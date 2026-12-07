@@ -1,0 +1,8 @@
+{
+  "versionCode": 3,
+  "versionName": "2.0.1",
+  "apkUrl": "https://github.com/rabi2016g-magix/dreamweaver-updates/releases/download/v2.0.1/DreamWeaver-Bedtime-Tales-2.0.1.apk",
+  "sha256": "eb8091147e75861b799444843da9c22e64042e849b4aca771068129850d8229a",
+  "notes": "What's new in 2.0.1\n• AI Keys: add several keys from Gemini, OpenAI, Claude, Groq, OpenRouter and DeepSeek. When one runs out, the app switches to the next automatically.\n• Talk to the storyteller: your child can ask a question out loud and hear the answer (needs a Gemini key).\n• Automatic updates: the app tells you when a new version is ready.\n• Fixes for colours on older phones, and the Back button now closes open panels first.",
+  "minSupported": 1
+}

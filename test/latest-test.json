@@ -1,0 +1,8 @@
+{
+  "versionCode": 999,
+  "versionName": "9.9.9-test",
+  "apkUrl": "https://github.com/rabi2016g-magix/dreamweaver-updates/releases/download/v2.0.1/DreamWeaver-Bedtime-Tales-2.0.1.apk",
+  "sha256": "eb8091147e75861b799444843da9c22e64042e849b4aca771068129850d8229a",
+  "notes": "TEST manifest for the emulator update test. Debug builds only; release builds never read this file.",
+  "minSupported": 1
+}
